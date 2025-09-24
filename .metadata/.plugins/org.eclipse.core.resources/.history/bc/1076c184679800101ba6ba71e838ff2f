@@ -1,0 +1,16 @@
+package config;
+
+import org.springframework.context.ConfigurableApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import test.Employee;
+import test.Person;
+
+public class Driver {
+	public static void main(String[] args) {
+		ConfigurableApplicationContext ac = new AnnotationConfigApplicationContext(Configuration.class);
+		Person p = (Person) ac.getBean("person");
+		System.out.println(p.getName());
+		Employee p = (Employee) ac.getBean("employee");
+	}
+}

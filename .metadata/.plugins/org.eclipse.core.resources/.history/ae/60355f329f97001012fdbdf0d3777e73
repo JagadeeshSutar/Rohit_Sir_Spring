@@ -1,0 +1,10 @@
+package demo;
+
+import org.springframework.core.io.ClassPathResource;
+import org.springframework.core.io.Resource;
+
+public class Driver {
+	public static void main(String[] args) {
+		Resource resource = new ClassPathResource("myconfig.xml");
+	}
+}

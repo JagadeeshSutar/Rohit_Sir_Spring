@@ -1,0 +1,14 @@
+package scope_annotation_on_class;
+
+import org.springframework.context.ConfigurableApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+
+public class Driver {
+	public static void main(String[] args) {
+		ConfigurableApplicationContext ac = new AnnotationConfigApplicationContext(Config.class);
+
+		Student s1 = ac.getBeans("student");
+		Student s2 = ac.getBeans("student");
+	}
+}

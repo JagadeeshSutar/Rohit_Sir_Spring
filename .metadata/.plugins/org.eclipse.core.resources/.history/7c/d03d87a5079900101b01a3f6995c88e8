@@ -1,0 +1,8 @@
+package scope_annotation_on_class;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Student {
+
+}

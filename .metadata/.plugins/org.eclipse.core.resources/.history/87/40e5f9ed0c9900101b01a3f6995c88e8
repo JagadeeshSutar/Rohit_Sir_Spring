@@ -1,0 +1,5 @@
+package using_values_from_properties_file;
+
+public class Student {
+	
+}

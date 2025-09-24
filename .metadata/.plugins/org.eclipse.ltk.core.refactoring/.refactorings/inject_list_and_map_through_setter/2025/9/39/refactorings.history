@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;myconfig.xml&apos; to &apos;component_scan_xml/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;inject_list_and_map_through_setter&apos;&#x0D;&#x0A;- Destination element: &apos;component_scan_xml/src/main/java&apos;&#x0D;&#x0A;- Original element: &apos;myconfig.xml&apos;" description="Copy file" destination="=component_scan_xml/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="src/main/java/myconfig.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1758610469950" units="0" version="1.0"/>
+</session>

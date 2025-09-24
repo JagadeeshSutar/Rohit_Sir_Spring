@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
+	<bean id="engine" class="demo.Engine"></bean>
+	<bean id="collegeBean" class="demo.College">
+		<property name="name" value="DSATM"></property>
+	</bean>
+	<bean id="studentBean" class="demo.Student">
+		<constructor-arg name="name" value="Rohit"></constructor-arg>
+		<constructor-arg name="college" ref="collegeBean"></constructor-arg>
+		<constructor-arg name="subjects">
+			<list>
+				<value>Math</value>
+				<value>Math</value>
+				<value>Math</value>
+			</list>
+		</constructor-arg>
+		<constructor-arg name="marks">
+			<map>
+				<entry key="Math" value="80"></entry>
+				<entry key="Math" value="80"></entry>
+				<entry key="Math" value="80"></entry>
+			</map>
+		</constructor-arg>
+	</bean>
+</beans>

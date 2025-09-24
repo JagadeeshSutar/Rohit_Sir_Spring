@@ -1,0 +1,8 @@
+package demo;
+
+import org.springframework.beans.factory.annotation.Qualifier;
+
+public class Employee {
+	@Qualifier(value="nokia")
+	private Mobile mobile;
+}

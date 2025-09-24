@@ -1,0 +1,15 @@
+package scope_annotation;
+
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Scope;
+
+@Configuration
+@ComponentScan(basePackages = "scope_annotation_on_class")
+public class Config {
+	@Scope("prototype")
+	Student student() {
+		return new Student();
+		
+	}
+}

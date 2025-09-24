@@ -1,0 +1,23 @@
+package using_values_from_properties_file;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.PropertySource;
+import org.springframework.context.annotation.Scope;
+
+@Configuration
+@ComponentScan(basePackages = "scope_annotation")
+@PropertySource("classpath:using_values_from_properties_file.properties")
+public class Config {
+	@Bean
+	@Scope("prototype")
+	Student student() {
+		return new Student();
+		
+	}
+	
+	//actuator
+	
+	//REST -representational state transfer
+}

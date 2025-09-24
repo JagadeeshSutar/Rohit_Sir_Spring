@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\HP\OneDrive\Desktop\Rohit_Sir_Spring\bean_annotation\src\main\java\demo\Driver.java"/>
+			<item value="C:\Users\HP\OneDrive\Desktop\Rohit_Sir_Spring\inject_object_without_xml\src\main\java\demo\Driver.java"/>
+			<item value="C:\Users\HP\OneDrive\Desktop\Rohit_Sir_Spring\inject_values_without_xml\src\main\java\config\Driver.java"/>
+			<item value="C:\Users\HP\OneDrive\Desktop\Rohit_Sir_Spring\inject_list_and_map_through_setter\src\main\java\myconfig.xml"/>
+			<item value="C:\Users\HP\OneDrive\Desktop\Rohit_Sir_Spring\inject_values_through_setter\src\main\java\demo\Driver.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="org.jsp"/>
+			<item value="com.jsp"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="bean_scope"/>
+			<item value="no_unique_bean_exception"/>
+			<item value="bean_annotation"/>
+			<item value="inject_object_without_xml"/>
+			<item value="inject_values_without_xml"/>
+			<item value="component_scan_xml"/>
+			<item value="post_construct_and_pre_destroy"/>
+			<item value="read_data_from_properties_file_using_xml"/>
+			<item value="random_one"/>
+			<item value="inject_list_and_map_through_setter"/>
+			<item value="inject_object_through_setter"/>
+			<item value="spring_example"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
